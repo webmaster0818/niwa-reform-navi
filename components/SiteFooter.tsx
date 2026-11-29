@@ -62,6 +62,11 @@ export default function SiteFooter() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href="/city/" className="hover:text-white transition-colors">
+                  市区町村別
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

@@ -5,6 +5,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import areas from "@/data/areas.json";
 import companies from "@/data/companies.json";
 import reviews from "@/data/reviews.json";
+import { cityGuides } from "@/data/cityGuides";
 import { OG_IMAGE } from "@/lib/og";
 
 const SITE = "https://garden-reform-navi.com";
@@ -49,6 +50,8 @@ export default async function AreaPage({ params }: Props) {
 
   const url = `${SITE}/area/${area.slug}/`;
   const others = areas.filter((a) => a.slug !== area.slug);
+  // 2026-11-30：市区町村別の外構ガイド（/city/）のうち、この地方の市
+  const cities = cityGuides.filter((c) => c.region === area.slug);
 
   const rows = companies.map((c) => ({
     ...c,
@@ -213,6 +216,29 @@ export default async function AreaPage({ params }: Props) {
           ))}
         </div>
       </div>
+
+      {cities.length > 0 && (
+        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6">
+          <h2 className="text-lg font-bold mb-2 text-gray-800">{area.name}の市の外構ガイド</h2>
+          <p className="text-sm text-gray-600 leading-relaxed mb-4">
+            市の公式ページで確認した、外構工事に関係する補助金と手続きを市ごとにまとめています。
+          </p>
+          <ul className="flex flex-wrap gap-2 text-sm">
+            {cities.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/city/${c.slug}/`} className="inline-block bg-bg rounded-full px-3 py-1.5 text-gray-700 hover:bg-emerald-100 transition-colors">
+                  {c.name}（{c.pref}）
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/city/" className="inline-block rounded-full px-3 py-1.5 text-primary font-bold hover:underline">
+                市区町村別の一覧へ
+              </Link>
+            </li>
+          </ul>
+        </div>
+      )}
 
       {/* Other areas */}
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6">
