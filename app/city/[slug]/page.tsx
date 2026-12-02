@@ -90,7 +90,9 @@ export default async function CityGuidePage({ params }: Props) {
     ],
   };
 
-  const allSources = c.sections.flatMap((s) => s.sources);
+  const allSources = c.sections
+    .flatMap((s) => s.sources)
+    .filter((x, i, arr) => arr.findIndex((y) => y.url === x.url) === i);
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
