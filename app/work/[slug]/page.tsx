@@ -54,7 +54,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
       {/* Header */}
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6">
         <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">{guide ? guide.h1 : work.meta ? work.meta.h1 : `${work.title}の費用相場・業者選びガイド`}</h1>
-        <p className="text-gray-600 leading-relaxed">{guide ? guide.lead : work.description}</p>
+        <p className="text-gray-600 leading-relaxed">{guide ? guide.lead : work.meta?.lead ?? work.description}</p>
         {guide && (
           <p className="text-xs text-gray-500 mt-3">各メーカーの公式サイトの記載を{guide.checked}に確認しています。製品の仕様は変更されることがあるため、購入・発注の前に最新のカタログで確認してください。</p>
         )}

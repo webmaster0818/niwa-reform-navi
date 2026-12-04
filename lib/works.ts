@@ -39,6 +39,7 @@ export type WorkCostAnswer = {
 };
 
 export type WorkMeta = {
+  lead?: string;
   title: string;
   description: string;
   h1: string;
