@@ -173,7 +173,7 @@
   <url><loc>https://garden-reform-navi.com/city/nagano/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/ueda/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/tsukuba/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://garden-reform-navi.com/city/utsunomiya/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/utsunomiya/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/fuji/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/toyota/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/hitachinaka/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -182,8 +182,8 @@
   <url><loc>https://garden-reform-navi.com/city/tsu/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/matsuyama/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/kawagoe/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://garden-reform-navi.com/city/oyama/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://garden-reform-navi.com/city/ota-gunma/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/oyama/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/ota-gunma/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/fukuyama/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/yamaguchi/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/kawaguchi/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -206,7 +206,7 @@
   <url><loc>https://garden-reform-navi.com/city/kitanagoya/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/yoshikawa/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/fujisawa/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://garden-reform-navi.com/city/koga/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/koga/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/iwata/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/toyonaka/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/shikokuchuo/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -246,4 +246,9 @@
   <url><loc>https://garden-reform-navi.com/city/moriya/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/naka/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://garden-reform-navi.com/city/chikusei/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/bando/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/moka/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/shimotsuke/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/tatebayashi/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://garden-reform-navi.com/city/ishinomaki/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
