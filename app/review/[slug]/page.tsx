@@ -77,7 +77,7 @@ export default async function ReviewPage({ params }: Props) {
 
       <header className="mt-2">
         <span className="label inline-block mb-3 text-primary">{hasQuotes ? "業者の口コミ・評判" : "業者の基本情報"}</span>
-        <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.title}</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.h1 ?? r.title}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
           <time dateTime={modified}>最終更新：{r.updatedAt}</time>
           <span className="w-px h-3 bg-border" />
@@ -134,7 +134,7 @@ export default async function ReviewPage({ params }: Props) {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-text-muted">{r.infoSource}</p>
+        <p className="mt-3 text-xs text-text-muted break-words">{r.infoSource}</p>
       </section>
 
       {/* Reviews / testimonials */}
