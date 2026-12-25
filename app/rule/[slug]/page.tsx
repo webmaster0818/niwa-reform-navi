@@ -34,6 +34,8 @@ export default async function RulePage({ params }: Props) {
 
   const url = `${SITE}/rule/${rule.slug}/`;
   const UPDATED = rule.updated;
+  // 条文をe-Govで確認した日が最終更新日と異なるページは lawsChecked に持つ
+  const LAWS_CHECKED = ("lawsChecked" in rule && rule.lawsChecked) || UPDATED;
   const refs: { name: string; url: string }[] = "refs" in rule && Array.isArray(rule.refs) ? rule.refs : [];
   const answer: string = "answer" in rule && typeof rule.answer === "string" ? rule.answer : "";
   const sameGroup = rules.filter((r) => r.slug !== rule.slug && r.group === rule.group);
@@ -302,7 +304,7 @@ export default async function RulePage({ params }: Props) {
           ))}
         </ul>
         <p className="text-xs text-gray-500 mt-4 leading-relaxed">
-          条文は{UPDATED}時点でe-Gov法令検索に掲載されていた内容を確認して転記しています。法令は改正されることがあるため、実際の手続きの前には最新の条文と、所管する窓口の案内をご確認ください。
+          条文は{LAWS_CHECKED}時点でe-Gov法令検索に掲載されていた内容を確認して転記しています。法令は改正されることがあるため、実際の手続きの前には最新の条文と、所管する窓口の案内をご確認ください。
         </p>
       </section>
 
