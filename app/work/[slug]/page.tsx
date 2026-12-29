@@ -119,7 +119,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
           </div>
           {sec.sources.length > 0 && (
             <p className="mt-4 text-xs text-gray-500 leading-relaxed">
-              出典（{guide.checked}確認）：
+              出典（{sec.checked ?? guide.checked}確認）：
               {sec.sources.map((l, li) => (
                 <span key={l.url}>
                   {li > 0 && "、"}

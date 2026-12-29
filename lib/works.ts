@@ -15,6 +15,7 @@ export type GuideBlock =
 
 export type GuideSection = {
   heading: string;
+  checked?: string;
   blocks: GuideBlock[];
   sources: SourceLink[];
 };
