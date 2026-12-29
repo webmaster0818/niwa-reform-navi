@@ -133,6 +133,87 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </p>
       )}
 
+      {/* 「ガーデンプラス やばい」「高い」への回答（2026-12-29 追加。国土交通省・特定商取引法ガイドで同日に確認した内容だけ。ガーデンプラスの評判は断定しない） */}
+      {slug === "garden-plus" && (
+        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6">
+          <h2 className="text-lg font-bold mb-3 text-gray-800">ガーデンプラスは「やばい」「高い」のか：契約の前に確認できること</h2>
+          <div className="text-sm text-gray-700 leading-relaxed space-y-4">
+            <p>
+              「やばい」という言葉だけでは、会社に問題があるかどうかは判断できません。契約の前に自分で確かめられるのは、建設業の許可、過去の行政処分、見積書と契約書の内容の3つです。ガーデンプラスに限らず、外構工事を頼むどの会社にも同じ方法が使えます。
+            </p>
+            <div>
+              <h3 className="font-bold text-gray-900 mb-1">1. 建設業の許可を確かめる</h3>
+              <p>
+                外構工事のように建築一式工事に当たらない工事は、1件の請負代金が500万円（税込）以上になると、建設業の許可が必要です。500万円未満の工事だけを請け負う会社は、許可がなくても営業できます。許可の有効期間は5年間で、更新しなければ失効します。会社名で許可を調べる方法は、
+                <Link href="/rule/kensetsugyo-kyoka/" className="text-primary underline">外構業者の建設業許可と契約書</Link>
+                で解説しています。
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold text-gray-900 mb-1">2. 過去の行政処分を調べる</h3>
+              <p>
+                国土交通省の
+                <a href="https://www.mlit.go.jp/nega-inf/" target="_blank" rel="noopener noreferrer" className="text-primary underline">ネガティブ情報等検索サイト</a>
+                では、建設業者の過去の処分歴を調べられます。「建設工事」の「建設業者」を選び、運営会社の正式な名称（株式会社ガーデンプラス）を入力します。処分歴が見つからないことは、工事の品質を保証するものではありません。
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold text-gray-900 mb-1">3. 見積書と契約書の条件を読む</h3>
+              <p>
+                「高い」かどうかは、同じ図面・同じ商品で他社の見積もりも取り、総額と内訳で比べると判断しやすくなります。見積書の確認点は
+                <Link href="/ranking/cheap/" className="text-primary underline">外構工事の費用を抑える方法</Link>
+                、着手金・支払い時期・保証の条件は
+                <Link href="/compare/ex-shop-vs-garden-plus/" className="text-primary underline">エクスショップとガーデンプラスの違い</Link>
+                で確認できます。契約書では、着手金の額と支払う日、解約した場合の費用、工事の完了を確認する期限、保証の期間と対象外の条件を、署名の前に確かめます。
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold text-gray-900 mb-2">契約の後に困ったときの相談先</h3>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border border-gray-200">
+                  <thead className="bg-gray-50">
+                    <tr>
+                      <th className="text-left p-3 border-b w-1/3">相談先</th>
+                      <th className="text-left p-3 border-b">できること</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="align-top">
+                      <th className="text-left p-3 border-b font-bold text-gray-800">消費者ホットライン（188）</th>
+                      <td className="p-3 border-b">全国共通の番号から、身近な消費生活相談窓口の案内を受けられます。</td>
+                    </tr>
+                    <tr className="align-top">
+                      <th className="text-left p-3 border-b font-bold text-gray-800">建設工事紛争審査会（国土交通省と各都道府県）</th>
+                      <td className="p-3 border-b">工事の不具合や代金、契約の解除をめぐる争いで、あっせん・調停・仲裁を申請できます。契約の当事者の一方または双方が建設業者である場合が対象です。申請手数料は、請求額が100万円までならあっせん10,000円・調停20,000円、200万円ならあっせん12,000円・調停24,000円です。ほかに通信運搬費などがかかります。</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <p>
+              自宅への訪問販売で契約した場合は、法律で決められた書面を受け取った日から数えて8日以内であれば、クーリング・オフができます。自分から業者を自宅に呼んで契約した場合は対象外になることがあるため、
+              <Link href="/rule/cooling-off/" className="text-primary underline">外構・庭工事のクーリング・オフ</Link>
+              で条件を確認してください。
+            </p>
+            <p className="text-xs text-gray-500">
+              出典：国土交通省{" "}
+              <a href="https://www.mlit.go.jp/totikensangyo/const/1_6_bt_000080.html" target="_blank" rel="noopener noreferrer" className="underline">建設業の許可とは</a>
+              ／
+              <a href="https://www.mlit.go.jp/nega-inf/about.html" target="_blank" rel="noopener noreferrer" className="underline">ネガティブ情報等検索サイトについて</a>
+              ／
+              <a href="https://www.mlit.go.jp/totikensangyo/const/totikensangyo_const_tk1_000073.html" target="_blank" rel="noopener noreferrer" className="underline">建設工事紛争審査会で取り扱う事件</a>
+              ／
+              <a href="https://www.mlit.go.jp/totikensangyo/const/totikensangyo_const_tk1_000076.html" target="_blank" rel="noopener noreferrer" className="underline">紛争処理に要する費用</a>
+              、特定商取引法ガイド{" "}
+              <a href="https://www.no-trouble.caa.go.jp/what/doortodoorsales/" target="_blank" rel="noopener noreferrer" className="underline">訪問販売</a>
+              ／
+              <a href="https://www.no-trouble.caa.go.jp/consultation/" target="_blank" rel="noopener noreferrer" className="underline">お問合せ窓口</a>
+              （いずれも2026年12月29日確認。国の公表内容を要約し、200万円の手数料は算出表から計算）
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* CTA */}
       <div className="bg-gradient-to-r from-accent to-blue-700 rounded-2xl p-8 text-white text-center mb-6">
         <h2 className="text-xl font-bold mb-2">{company.name}の無料見積もり</h2>
