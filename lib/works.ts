@@ -58,6 +58,7 @@ export type Work = {
   guide?: WorkGuide;
   meta?: WorkMeta;
   costAnswer?: WorkCostAnswer;
+  extraSections?: GuideSection[];
 };
 
 export type WorkWithStats = Work & { duration: string; difficulty: string };

@@ -43,6 +43,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
   const recommendedComps = companies.filter((c) => work.recommendedCompanies.includes(c.slug));
   const relatedRules = rules.filter((r) => r.relatedWorks.includes(work.slug));
   const guide = work.guide;
+  const sections = guide ? guide.sections : work.extraSections ?? [];
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
@@ -81,7 +82,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
       )}
 
       {/* Guide sections（メーカー公式の記載） */}
-      {guide && guide.sections.map((sec, si) => (
+      {sections.map((sec, si) => (
         <section key={si} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6">
           <h2 className="text-lg font-bold mb-4 text-gray-800">{sec.heading}</h2>
           <div className="space-y-4 text-sm text-gray-700 leading-relaxed">
@@ -119,7 +120,7 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
           </div>
           {sec.sources.length > 0 && (
             <p className="mt-4 text-xs text-gray-500 leading-relaxed">
-              出典（{sec.checked ?? guide.checked}確認）：
+              出典（{sec.checked ?? guide?.checked}確認）：
               {sec.sources.map((l, li) => (
                 <span key={l.url}>
                   {li > 0 && "、"}
