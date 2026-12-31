@@ -157,7 +157,7 @@ export default async function RulePage({ params }: Props) {
         <h2 className="text-lg font-bold mb-1 text-gray-800">{rule.tableHeading}</h2>
         <p className="text-xs text-gray-500 mb-4 leading-relaxed">{rule.tableNote}</p>
         <div className="overflow-x-auto">
-          <table className="w-full text-sm border-collapse">
+          <table className="w-full text-sm border-collapse min-w-[640px]">
             <thead>
               <tr className="bg-bg text-left">
                 {rule.tableColumns.map((c, i) => (
