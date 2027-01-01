@@ -144,7 +144,7 @@ export default async function BlockWallSubsidyCityPage({ params }: Props) {
             <tbody>
               {overview.map(([k, v]) => (
                 <tr key={k} className="border-t border-gray-100 align-top">
-                  <th className="p-3 font-bold text-gray-800 whitespace-nowrap text-left bg-bg w-36">{k}</th>
+                  <th className="p-3 font-bold text-gray-800 md:whitespace-nowrap text-left bg-bg w-24 md:w-36">{k}</th>
                   <td className="p-3 text-gray-700 leading-relaxed">{v}</td>
                 </tr>
               ))}
@@ -167,7 +167,7 @@ export default async function BlockWallSubsidyCityPage({ params }: Props) {
             <tbody>
               {s.amounts.map((a, i) => (
                 <tr key={i} className="border-t border-gray-100 align-top">
-                  <td className="p-3 font-bold text-gray-800 whitespace-nowrap">{a.item}</td>
+                  <td className="p-3 font-bold text-gray-800 w-2/5 md:w-auto md:whitespace-nowrap">{a.item}</td>
                   <td className="p-3 text-gray-700 leading-relaxed">{a.detail}</td>
                 </tr>
               ))}

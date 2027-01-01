@@ -176,7 +176,7 @@ export default async function IkegakiSubsidyCityPage({ params }: Props) {
             <tbody>
               {s.amounts.map((a, i) => (
                 <tr key={i} className="border-t border-gray-100 align-top">
-                  <td className="p-3 font-bold text-gray-800 whitespace-nowrap">{a.item}</td>
+                  <td className="p-3 font-bold text-gray-800 w-2/5 md:w-auto md:whitespace-nowrap">{a.item}</td>
                   <td className="p-3 text-gray-700 leading-relaxed">{a.detail}</td>
                 </tr>
               ))}
