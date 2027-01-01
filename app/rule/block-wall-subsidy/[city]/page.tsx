@@ -45,6 +45,7 @@ export default async function BlockWallSubsidyCityPage({ params }: Props) {
   const toc = [
     { id: "overview", label: "制度の概要" },
     { id: "amount", label: "補助の内容と上限額" },
+    ...(s.denseArea ? [{ id: "dense-area", label: s.denseArea.heading }] : []),
     { id: "target", label: "対象になる塀と工事" },
     ...(s.flow.length > 0 ? [{ id: "flow", label: "申請の流れ" }] : []),
     ...(s.notes.length > 0 ? [{ id: "notes", label: "申請前に確認しておきたい点" }] : []),
@@ -175,6 +176,43 @@ export default async function BlockWallSubsidyCityPage({ params }: Props) {
           </table>
         </div>
       </section>
+
+      {s.denseArea && (
+        <section id="dense-area" className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6 scroll-mt-4">
+          <h2 className="text-lg font-bold mb-3 text-gray-800">{s.denseArea.heading}</h2>
+          <p className="text-sm text-gray-600 leading-relaxed mb-4">{s.denseArea.intro}</p>
+          <div className="space-y-3 mb-5">
+            {s.denseArea.rows.map((r) => (
+              <div key={r.item} className="border border-gray-200 rounded-xl overflow-hidden text-sm">
+                <h3 className="bg-bg px-4 py-2 font-bold text-gray-800">{r.item}</h3>
+                <dl className="grid sm:grid-cols-2">
+                  <div className="px-4 py-3 border-b sm:border-b-0 sm:border-r border-gray-100">
+                    <dt className="text-xs text-gray-500 mb-1">下の地域以外</dt>
+                    <dd className="text-gray-700 leading-relaxed">{r.normal}</dd>
+                  </div>
+                  <div className="px-4 py-3">
+                    <dt className="text-xs text-gray-500 mb-1">主な木造住宅密集地域</dt>
+                    <dd className="text-gray-700 leading-relaxed">{r.dense}</dd>
+                  </div>
+                </dl>
+              </div>
+            ))}
+          </div>
+          <h3 className="text-base font-bold text-gray-800 mb-2">主な木造住宅密集地域の地区</h3>
+          <table className="w-full text-sm border-collapse mb-4">
+            <tbody>
+              {s.denseArea.districts.map(([ward, names]) => (
+                <tr key={ward} className="border-t border-gray-100 align-top">
+                  <th className="p-3 font-bold text-gray-800 text-left bg-bg w-28 md:w-36">{ward}</th>
+                  <td className="p-3 text-gray-700 leading-relaxed">{names}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="text-sm text-gray-600 leading-relaxed">{s.denseArea.note}</p>
+          <p className="text-xs text-gray-500 mt-3">出典：{s.name}公式ページ（{s.checked} 確認）</p>
+        </section>
+      )}
 
       <section id="target" className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6 scroll-mt-4">
         <h2 className="text-lg font-bold mb-3 text-gray-800">対象になる塀と工事</h2>

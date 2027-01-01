@@ -33,6 +33,14 @@ export type Subsidy = {
   sisterPage?: { url: string; label: string };
   // 公式ページの更新日が古い自治体で、区に最新の内容を確認するよう冒頭で案内する（2026-11-18 okina 承認 23：葛飾区）
   confirmNotice?: { text: string; checked: string };
+  // 同じ市に、地域を限った別の補助制度がある場合の比較（2027-01-01 名古屋市の木造住宅密集地域）
+  denseArea?: {
+    heading: string;
+    intro: string;
+    rows: { item: string; normal: string; dense: string }[];
+    districts: [string, string][];
+    note: string;
+  };
   // 自治体別ページを持つ場合のみ
   page?: {
     metaTitle: string;
