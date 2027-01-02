@@ -160,6 +160,13 @@ export default async function CityGuidePage({ params }: Props) {
           <h2 className="text-lg font-bold mb-1 text-gray-800">{s.heading}</h2>
           <p className="text-xs text-gray-500 mb-3">窓口：{s.dept}</p>
           <p className="text-sm text-gray-600 leading-relaxed mb-4">{s.intro}</p>
+          {s.more && (
+            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+              詳しくは
+              <Link href={s.more.href} className="text-primary hover:underline">{s.more.label}</Link>
+              をご覧ください。
+            </p>
+          )}
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
               <tbody>
